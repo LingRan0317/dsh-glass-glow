@@ -1,0 +1,4 @@
+- insert:
+    - id: glass-glow
+      name: 'dsh-glass-glow'
+      config: {}
