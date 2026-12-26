@@ -1,0 +1,51 @@
+{
+  "name": "dsh-glass-glow",
+  "version": "3.5.0",
+  "description": "为 DeepSeek Harness 的毛玻璃界面加入 iOS 26 风格的液态玻璃边缘折射（refraction），含白色细亮边、可调通透浮层与按元素尺寸动态生成的折射贴图。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "license": "MIT",
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "glassmorphism",
+    "liquid-glass",
+    "refraction",
+    "ui",
+    "theme"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "author": {
+    "name": "LingRan0317",
+    "url": "https://github.com/LingRan0317"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LingRan0317/dsh-glass-glow.git"
+  },
+  "homepage": "https://github.com/LingRan0317/dsh-glass-glow#readme",
+  "bugs": {
+    "url": "https://github.com/LingRan0317/dsh-glass-glow/issues"
+  }
+}
